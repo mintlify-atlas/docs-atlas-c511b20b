@@ -1,0 +1,109 @@
+{
+  "projectType": "saas",
+  "projectName": "SecureScan",
+  "projectDescription": "Web-based security code analysis platform orchestrating Semgrep, npm audit, and Composer audit with OWASP Top 10 2025 mapping.",
+  "theme": "aspen",
+  "primaryColor": "#848c8e",
+  "lightColor": "#11161e",
+  "darkColor": "#cfd0d2",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/automated-scanning",
+              "features/owasp-mapping",
+              "features/security-scoring",
+              "features/dashboard",
+              "features/export-reports"
+            ]
+          },
+          {
+            "group": "User Guide",
+            "pages": [
+              "guides/launching-scans",
+              "guides/authentication",
+              "guides/scan-history",
+              "guides/understanding-results"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "REST API",
+            "pages": [
+              "api/overview",
+              "api/authentication",
+              "api/scan-jobs",
+              "api/vulnerabilities"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Architecture",
+            "pages": [
+              "development/architecture",
+              "development/pipeline",
+              "development/entities"
+            ]
+          },
+          {
+            "group": "Services",
+            "pages": [
+              "development/services/orchestrator",
+              "development/services/semgrep",
+              "development/services/composer-audit",
+              "development/services/npm-audit"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "development/docker",
+              "development/cli-commands",
+              "development/configuration"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Automated GitHub repository scanning",
+    "OWASP Top 10 2025 vulnerability mapping",
+    "Multi-tool security analysis (Semgrep, npm audit, Composer audit)",
+    "Security scoring system (0-100)",
+    "Interactive dashboard with severity filters",
+    "PDF and JSON report exports",
+    "User authentication and scan history tracking"
+  ],
+  "publicApiSurface": [
+    "POST /api/scan_jobs - Submit a new security scan",
+    "GET /api/scan_jobs/{id} - Retrieve scan results",
+    "GET /api/scan_jobs - List user's scan history",
+    "POST /scan/launch - Launch scan via web interface",
+    "POST /scan/{id}/run - Execute scan analysis",
+    "GET /dashboard/{id} - View scan dashboard",
+    "GET /dashboard/{id}/export/json - Export scan as JSON",
+    "GET /dashboard/{id}/export/pdf - Export scan as PDF",
+    "php bin/console app:scan <repo-url> - CLI scan command"
+  ]
+}
